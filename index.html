@@ -2,65 +2,40 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Tailwind CSS Example Page</title>
-    <!-- Tailwind CSS CDN -->
+    <title>Lab10</title>
     <script src="https://cdn.tailwindcss.com"></script>
 </head>
-<body class="bg-gray-100 font-sans p-8">
+<body class="bg-blue-100 font-serif p-5 text-black">
+    <div class="mx-auto bg-white p-8 rounded-lg shadow">
+        <h1 class="mb-8 text-3xl font-bold text-center text-black">Problem 2 Lab10</h1>
 
-    <div class="max-w-4xl mx-auto bg-white p-8 rounded-lg shadow-lg">
-
-        <!-- Page Title -->
-        <h1 class="text-4xl font-bold text-center text-gray-800 mb-6">My Tailwind CSS Page</h1>
-
-        <!-- Installation Section -->
-        <section class="mb-6">
-            <h2 class="text-2xl font-semibold mb-2">How I Installed Tailwind CSS</h2>
-            <p class="text-gray-700">
-                I used the <strong>CDN method</strong> for Tailwind CSS because it is the simplest way to get started. 
-                I included the following script tag in the &lt;head&gt; section of my HTML page:
-            </p>
-            <pre class="bg-gray-200 p-2 rounded mt-2">
-&lt;script src="https://cdn.tailwindcss.com"&gt;&lt;/script&gt;
-            </pre>
-            <p class="text-gray-700 mt-2">
-                This allows me to use Tailwind utility classes without installing any software or setting up a build process.
+      
+        <section class="bg-pink-100 p-6 rounded shadow mb-6">
+            <h2 class="text-xl font-bold mb-2 text-center">Installation</h2>
+            <p>
+                I included Tailwind CSS via the CDN by adding the following line: script src="https://cdn.tailwindcss.com"
             </p>
         </section>
 
-        <!-- Building Section -->
-        <section class="mb-6">
-            <h2 class="text-2xl font-semibold mb-2">How I Built the Page</h2>
-            <p class="text-gray-700">
-                I structured the page using semantic HTML and styled it entirely with Tailwind utility classes. 
-                For example, I centered the title using <code>text-center</code>, added padding with <code>p-8</code>, 
-                and applied background and text colors using <code>bg-gray-100</code> and <code>text-gray-800</code>.
-            </p>
-            <p class="text-gray-700 mt-2">
-                I also used Tailwind classes for layout, shadows, and rounded corners to create a clean card-style content area.
+        <section class="bg-pink-100 p-6 rounded shadow mb-6">
+            <h2 class="text-xl font-bold mb-2 text-center">Process</h2>
+            <p>
+                I made a simple layout with a white box and three pink sections inside.<br>
+                Used Tailwind classes for colors, spacing, and shadows.<br>
+                Kept it clean and straightforward.
             </p>
         </section>
 
-        <!-- Difficulties Section -->
-        <section>
-            <h2 class="text-2xl font-semibold mb-2">Difficulties Encountered and Solutions</h2>
-            <ul class="list-disc list-inside text-gray-700">
-                <li>At first, I was unsure how Tailwind classes worked, so the layout did not look as expected. 
-                    I solved this by checking the Tailwind documentation for utility classes.</li>
-                <li>Some text was not readable on certain backgrounds. 
-                    I fixed this by using Tailwind's text color utilities like <code>text-gray-800</code> and <code>text-blue-500</code>.</li>
-                <li>Getting consistent spacing required learning how padding, margin, and spacing utilities work. 
-                    Using <code>p-8</code>, <code>mb-6</code>, and <code>mt-2</code> solved the problem.</li>
-            </ul>
+        <section class="bg-pink-100 p-6 rounded shadow mb-6">
+            <h2 class="text-xl font-bold mb-2 text-center">Difficulties</h2>
+            <p>
+                Learning Tailwind's utility classes was a bit tricky at first, but following tutorials helped a lot.  
+                I also had to spend some time figuring out how the hosting worked.  
+                And I didnt realize that the main page in the root folder needs to be named index.html.
+            </p>
         </section>
-
-        <!-- Footer -->
-        <footer class="text-center mt-8 text-gray-600 text-sm">
-            Hosted using Tailwind CSS CDN — page created for Problem 2 assignment.
-        </footer>
 
     </div>
 
 </body>
 </html>
-
