@@ -2,154 +2,65 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Tailwind CSS Framework Demo</title>
-    <!-- Using Tailwind CSS via CDN -->
+    <title>Tailwind CSS Example Page</title>
+    <!-- Tailwind CSS CDN -->
     <script src="https://cdn.tailwindcss.com"></script>
 </head>
-<body class="bg-gray-100 min-h-screen">
-    <!-- Navigation -->
-    <nav class="bg-blue-600 text-white p-4 shadow-lg">
-        <div class="container mx-auto flex justify-between items-center">
-            <h1 class="text-2xl font-bold">Tailwind CSS Demo</h1>
-            <div class="space-x-4">
-                <a href="#installation" class="hover:text-blue-200 transition">Installation</a>
-                <a href="#building" class="hover:text-blue-200 transition">Building Process</a>
-                <a href="#difficulties" class="hover:text-blue-200 transition">Challenges</a>
-            </div>
-        </div>
-    </nav>
+<body class="bg-gray-100 font-sans p-8">
 
-    <!-- Hero Section -->
-    <header class="bg-gradient-to-r from-blue-500 to-purple-600 text-white py-20">
-        <div class="container mx-auto text-center">
-            <h1 class="text-5xl font-bold mb-4">Exploring Tailwind CSS</h1>
-            <p class="text-xl mb-8">A utility-first CSS framework for rapid UI development</p>
-            <button class="bg-white text-blue-600 px-8 py-3 rounded-lg font-semibold hover:bg-gray-100 transition transform hover:-translate-y-1">
-                Get Started
-            </button>
-        </div>
-    </header>
+    <div class="max-w-4xl mx-auto bg-white p-8 rounded-lg shadow-lg">
 
-    <!-- Main Content -->
-    <main class="container mx-auto px-4 py-12">
+        <!-- Page Title -->
+        <h1 class="text-4xl font-bold text-center text-gray-800 mb-6">My Tailwind CSS Page</h1>
+
         <!-- Installation Section -->
-        <section id="installation" class="mb-16 bg-white rounded-lg shadow-md p-8">
-            <h2 class="text-3xl font-bold text-gray-800 mb-6">📦 Installation Process</h2>
-            <div class="grid md:grid-cols-2 gap-8">
-                <div>
-                    <h3 class="text-xl font-semibold text-blue-600 mb-4">Method 1: CDN (Easiest)</h3>
-                    <p class="text-gray-600 mb-4">For quick prototyping, include Tailwind via CDN:</p>
-                    <pre class="bg-gray-800 text-green-400 p-4 rounded-lg overflow-x-auto">
-&lt;script src="https://cdn.tailwindcss.com"&gt;&lt;/script&gt;</pre>
-                </div>
-                <div>
-                    <h3 class="text-xl font-semibold text-blue-600 mb-4">Method 2: npm (Recommended)</h3>
-                    <p class="text-gray-600 mb-4">For production projects, install via npm:</p>
-                    <pre class="bg-gray-800 text-green-400 p-4 rounded-lg overflow-x-auto">
-npm install -D tailwindcss
-npx tailwindcss init</pre>
-                </div>
-            </div>
+        <section class="mb-6">
+            <h2 class="text-2xl font-semibold mb-2">How I Installed Tailwind CSS</h2>
+            <p class="text-gray-700">
+                I used the <strong>CDN method</strong> for Tailwind CSS because it is the simplest way to get started. 
+                I included the following script tag in the &lt;head&gt; section of my HTML page:
+            </p>
+            <pre class="bg-gray-200 p-2 rounded mt-2">
+&lt;script src="https://cdn.tailwindcss.com"&gt;&lt;/script&gt;
+            </pre>
+            <p class="text-gray-700 mt-2">
+                This allows me to use Tailwind utility classes without installing any software or setting up a build process.
+            </p>
         </section>
 
-        <!-- Building Process Section -->
-        <section id="building" class="mb-16 bg-white rounded-lg shadow-md p-8">
-            <h2 class="text-3xl font-bold text-gray-800 mb-6">🔨 How I Built This Page</h2>
-            <div class="space-y-6">
-                <div class="flex items-start space-x-4">
-                    <div class="bg-green-100 text-green-800 rounded-full p-2 mt-1">
-                        <span class="font-bold">1</span>
-                    </div>
-                    <div>
-                        <h3 class="text-xl font-semibold text-gray-800">Started with Basic HTML Structure</h3>
-                        <p class="text-gray-600">Created a standard HTML5 document and included Tailwind CSS via CDN in the head section.</p>
-                    </div>
-                </div>
-                
-                <div class="flex items-start space-x-4">
-                    <div class="bg-green-100 text-green-800 rounded-full p-2 mt-1">
-                        <span class="font-bold">2</span>
-                    </div>
-                    <div>
-                        <h3 class="text-xl font-semibold text-gray-800">Applied Utility Classes</h3>
-                        <p class="text-gray-600">Used Tailwind's utility classes for layout, spacing, colors, and responsiveness:</p>
-                        <pre class="bg-gray-800 text-green-400 p-3 rounded-lg mt-2 text-sm">
-&lt;div class="bg-blue-600 text-white p-4 shadow-lg"&gt;
-    &lt;h1 class="text-2xl font-bold"&gt;Title&lt;/h1&gt;
-&lt;/div&gt;</pre>
-                    </div>
-                </div>
-
-                <div class="flex items-start space-x-4">
-                    <div class="bg-green-100 text-green-800 rounded-full p-2 mt-1">
-                        <span class="font-bold">3</span>
-                    </div>
-                    <div>
-                        <h3 class="text-xl font-semibold text-gray-800">Implemented Responsive Design</h3>
-                        <p class="text-gray-600">Used responsive prefixes like <code class="bg-gray-200 px-1 rounded">md:</code>, <code class="bg-gray-200 px-1 rounded">lg:</code> to create mobile-first responsive layouts.</p>
-                    </div>
-                </div>
-            </div>
+        <!-- Building Section -->
+        <section class="mb-6">
+            <h2 class="text-2xl font-semibold mb-2">How I Built the Page</h2>
+            <p class="text-gray-700">
+                I structured the page using semantic HTML and styled it entirely with Tailwind utility classes. 
+                For example, I centered the title using <code>text-center</code>, added padding with <code>p-8</code>, 
+                and applied background and text colors using <code>bg-gray-100</code> and <code>text-gray-800</code>.
+            </p>
+            <p class="text-gray-700 mt-2">
+                I also used Tailwind classes for layout, shadows, and rounded corners to create a clean card-style content area.
+            </p>
         </section>
 
         <!-- Difficulties Section -->
-        <section id="difficulties" class="bg-white rounded-lg shadow-md p-8">
-            <h2 class="text-3xl font-bold text-gray-800 mb-6">🚧 Challenges & Solutions</h2>
-            <div class="space-y-6">
-                <div class="border-l-4 border-red-400 pl-4 py-2">
-                    <h3 class="text-xl font-semibold text-red-600">Challenge 1: Learning Curve with Utility Classes</h3>
-                    <p class="text-gray-600 mb-2">Initially overwhelming with numerous utility classes to remember.</p>
-                    <p class="text-green-600 font-semibold">Solution: Used Tailwind CSS Cheat Sheet and practiced with small components first.</p>
-                </div>
-
-                <div class="border-l-4 border-yellow-400 pl-4 py-2">
-                    <h3 class="text-xl font-semibold text-yellow-600">Challenge 2: Verbose HTML</h3>
-                    <p class="text-gray-600 mb-2">HTML files became lengthy with many class names.</p>
-                    <p class="text-green-600 font-semibold">Solution: Learned to use @apply directive in CSS for repetitive styles and component extraction.</p>
-                </div>
-
-                <div class="border-l-4 border-blue-400 pl-4 py-2">
-                    <h3 class="text-xl font-semibold text-blue-600">Challenge 3: Custom Configuration</h3>
-                    <p class="text-gray-600 mb-2">Needed custom colors and breakpoints beyond default theme.</p>
-                    <p class="text-green-600 font-semibold">Solution: Created tailwind.config.js file and learned to extend the default configuration.</p>
-                </div>
-            </div>
+        <section>
+            <h2 class="text-2xl font-semibold mb-2">Difficulties Encountered and Solutions</h2>
+            <ul class="list-disc list-inside text-gray-700">
+                <li>At first, I was unsure how Tailwind classes worked, so the layout did not look as expected. 
+                    I solved this by checking the Tailwind documentation for utility classes.</li>
+                <li>Some text was not readable on certain backgrounds. 
+                    I fixed this by using Tailwind's text color utilities like <code>text-gray-800</code> and <code>text-blue-500</code>.</li>
+                <li>Getting consistent spacing required learning how padding, margin, and spacing utilities work. 
+                    Using <code>p-8</code>, <code>mb-6</code>, and <code>mt-2</code> solved the problem.</li>
+            </ul>
         </section>
 
-        <!-- Features Showcase -->
-        <section class="mt-16 bg-white rounded-lg shadow-md p-8">
-            <h2 class="text-3xl font-bold text-gray-800 mb-8 text-center">✨ Tailwind CSS Features</h2>
-            <div class="grid md:grid-cols-3 gap-6">
-                <div class="text-center p-6 bg-blue-50 rounded-lg">
-                    <div class="text-4xl mb-4">⚡</div>
-                    <h3 class="text-xl font-semibold mb-2">Rapid Development</h3>
-                    <p class="text-gray-600">Build custom designs without writing CSS</p>
-                </div>
-                <div class="text-center p-6 bg-green-50 rounded-lg">
-                    <div class="text-4xl mb-4">📱</div>
-                    <h3 class="text-xl font-semibold mb-2">Responsive First</h3>
-                    <p class="text-gray-600">Mobile-first responsive design built-in</p>
-                </div>
-                <div class="text-center p-6 bg-purple-50 rounded-lg">
-                    <div class="text-4xl mb-4">🎨</div>
-                    <h3 class="text-xl font-semibold mb-2">Customizable</h3>
-                    <p class="text-gray-600">Extend and customize every aspect</p>
-                </div>
-            </div>
-        </section>
-    </main>
+        <!-- Footer -->
+        <footer class="text-center mt-8 text-gray-600 text-sm">
+            Hosted using Tailwind CSS CDN — page created for Problem 2 assignment.
+        </footer>
 
-    <!-- Footer -->
-    <footer class="bg-gray-800 text-white py-8 mt-12">
-        <div class="container mx-auto text-center">
-            <p class="mb-4">Built with Tailwind CSS - A Utility-First CSS Framework</p>
-            <div class="space-x-6">
-                <a href="#" class="hover:text-blue-300 transition">GitHub</a>
-                <a href="#" class="hover:text-blue-300 transition">Documentation</a>
-                <a href="#" class="hover:text-blue-300 transition">Examples</a>
-            </div>
-        </div>
-    </footer>
+    </div>
+
 </body>
 </html>
+
